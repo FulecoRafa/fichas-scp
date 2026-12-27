@@ -1,4 +1,36 @@
-# Fichas de personagem
+# Campanha SCP
+
+## Briefing da missão
+
+Prioridade máxima. Destinado ao time de resposta tático.
+
+### Situação
+
+Acabamos de transferir um SCP para uma das nossas bases. A carga chegou e a entrega foi confirmada.
+
+Depois disso, a base parou de responder. Ninguém atende em nenhum canal, e não sabemos o motivo.
+
+Vocês são o time de resposta tático. Vocês vão entrar.
+
+### Objetivos
+
+1. Descobrir o que está acontecendo na base.
+2. Adquirir provas: documentos, registros, gravações ou amostras.
+3. Voltar para reportar.
+
+### O que ainda não sabemos
+
+- Se há sobreviventes.
+- Se a contenção foi mantida.
+- Por que as comunicações caíram.
+
+### Lembrem-se
+
+Nenhuma prova vale nada se ninguém voltar com ela.
+
+[Briefing em PDF](pdf/Briefing.pdf)
+
+## Fichas de personagem
 
 Fichas de Ordem Paranormal RPG da campanha. Todos começam em NEX 20%.
 
