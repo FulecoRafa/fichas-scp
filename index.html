@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentes · Ordem Paranormal</title>
+<!-- Gerado por ferramentas/fichas/gerar.js. Não edite aqui: altere o JSON em dados/personagens/. -->
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--cor:#9b5de5;--fundo:#12101c;--painel:#1c1930;--linha:#393257;--texto:#ece9f6;--fraco:#aba4c4;--roxo:#c9a6ff}
+body{background:var(--fundo);color:var(--texto);font:16px/1.5 "Segoe UI",system-ui,-apple-system,sans-serif;padding:20px}
+a{color:var(--roxo)}
+.folha{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+.topo{display:grid;grid-template-columns:180px 1fr;gap:22px;background:var(--painel);border:1px solid var(--linha);border-top:4px solid var(--cor);border-radius:10px;padding:20px}
+.retrato{width:180px;height:220px;object-fit:cover;object-position:50% 15%;border-radius:8px;border:1px solid var(--linha);display:block}
+figure{margin:0}figcaption,.direitos{color:var(--fraco);font-size:.82rem;line-height:1.4}figcaption{margin-top:6px}
+.vazio{display:grid;place-items:center;font-size:4rem;font-weight:700;color:var(--fraco);background:#262140}
+h1{font-size:2.1rem;line-height:1.15}
+.cod{color:var(--roxo);font-size:1.15rem;margin-top:2px}
+.var{display:inline-block;border:1px solid var(--cor);border-radius:6px;padding:2px 10px;margin-top:8px;font-weight:600}
+.id{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px 18px;margin-top:16px}
+.id dt,.rot{color:var(--fraco);font-size:.82rem}
+.id dd{margin:0;font-weight:600}
+.vitais{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.vital{background:var(--painel);border:1px solid var(--linha);border-radius:10px;padding:12px;text-align:center}
+.vital b{font-size:2rem;line-height:1.2;font-variant-numeric:tabular-nums}
+.vital small{color:var(--fraco);font-size:1rem}
+.pv{border-top:4px solid #ff6b6b}.pe{border-top:4px solid #5cb8ff}.san{border-top:4px solid #c08bff}.def{border-top:4px solid #58d99a}
+.vital .bt{display:flex;justify-content:center;gap:8px;margin-top:6px}
+button{background:#2b2549;color:var(--texto);border:1px solid var(--linha);border-radius:6px;min-width:44px;min-height:36px;font:inherit;font-weight:600;cursor:pointer}
+button:hover{background:#3a3262}button:focus-visible,a:focus-visible{outline:2px solid var(--roxo);outline-offset:2px}
+.atr{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.atr div{background:var(--painel);border:1px solid var(--linha);border-radius:10px;text-align:center;padding:10px 4px}
+.atr b{display:block;font-size:2rem;line-height:1.15}
+section{background:var(--painel);border:1px solid var(--linha);border-radius:10px;padding:18px 20px}
+h2{font-size:1.2rem;color:var(--roxo);margin-bottom:10px}
+.rola{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;color:var(--fraco);font-weight:600;font-size:.85rem;padding:4px 10px 6px 0}
+td{padding:8px 10px 8px 0;border-top:1px solid var(--linha);vertical-align:top}
+td.n{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+td small,.nota{color:var(--fraco);font-size:.9rem;display:block}
+.per{columns:230px;column-gap:24px}
+.per div{break-inside:avoid;display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--linha);color:var(--fraco)}
+.per .t{color:var(--texto);font-weight:600}.per .t::before{content:"●";color:var(--cor);margin-right:6px}
+.per i{font-style:normal;font-size:.8rem;color:var(--fraco);font-weight:400}
+.per span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.habs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.hab{border:1px solid var(--linha);border-radius:8px;padding:12px 14px}
+.hab h3{font-size:1.02rem;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.custo{background:#25476a;color:#d9eeff;border-radius:4px;padding:0 7px;font-size:.85rem}
+.hb{background:#5a4212;color:#ffe2a3;border-radius:4px;padding:0 7px;font-size:.8rem;font-weight:600}
+.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ul{padding-left:20px}li{margin-bottom:6px}
+.hist .txt{columns:380px;column-gap:32px}.hist p{margin-bottom:10px}
+@media(max-width:720px){body{padding:12px}.topo{grid-template-columns:1fr}.vitais{grid-template-columns:1fr 1fr}.duas{grid-template-columns:minmax(0,1fr)}section{padding:14px}.per,.hist .txt{columns:1}.id{grid-template-columns:1fr 1fr}.atk,.atk tbody{display:block}.atk tr{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--linha);padding:8px 0}.atk tr:first-child{display:none}.atk td{border:0;padding:3px 0}.atk td:first-child{grid-column:1/-1}.atk td[data-r]::before{content:attr(data-r) ": ";color:var(--fraco);font-weight:400}.atr{gap:6px}.atr b{font-size:1.5rem}.atr span{font-size:.75rem}h1{font-size:1.7rem}}
+
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.ag{background:var(--painel);border:1px solid var(--linha);border-top:4px solid var(--cor);border-radius:10px;overflow:hidden}
+.ag .retrato{width:100%;height:300px;border:0;border-radius:0;object-position:50% 0}
+.ag figcaption{margin:8px 16px 0}.ag .corpo{padding:10px 16px 14px}
+.ag h2{color:var(--texto);margin:0}.ag p{margin-top:4px}
+.ag .links{display:flex;gap:16px;margin-top:10px}
+.num{font-variant-numeric:tabular-nums;color:var(--fraco)}
+header p{color:var(--fraco);max-width:65ch;margin-top:6px}
+</style>
+</head>
+<body>
+<main class="folha">
+<header><h1>Agentes da Fundação</h1><p>Fichas de Ordem Paranormal RPG da campanha. Todos começam em NEX 20%, com patente de Operador.</p></header>
+<div class="grade"><article class="ag" style="--cor:#d9483b"><figure><img class="retrato" src="img/Alara.jpeg" alt="Retrato de Alara Akbash"><figcaption>Arte: © Celine Loretti<br>Instagram: <a href="https://www.instagram.com/ce_loretti/">@ce_loretti</a></figcaption></figure><div class="corpo"><h2>Alara Akbash</h2><div class="cod">“Zoroastra”</div>
+<p>Combatente, Comandante de Campo</p><p class="num">PV 40 · PE 12 · SAN 21 · Defesa 17</p>
+<div class="links"><a href="Alara_op.html" aria-label="Abrir ficha de Alara Akbash">Abrir ficha</a><a href="print/Alara_print.html" aria-label="Imprimir ficha de Alara Akbash">Imprimir</a></div></div></article>
+<article class="ag" style="--cor:#1fb5a8"><figure><img class="retrato" src="img/Anaru.png" alt="Retrato de Anaru Waititi"><figcaption>Arte: © Celine Loretti<br>Instagram: <a href="https://www.instagram.com/ce_loretti/">@ce_loretti</a></figcaption></figure><div class="corpo"><h2>Anaru Waititi</h2><div class="cod">“Moana”</div>
+<p>Especialista, Infiltrador</p><p class="num">PV 37 · PE 20 · SAN 28 · Defesa 18</p>
+<div class="links"><a href="Anaru_op.html" aria-label="Abrir ficha de Anaru Waititi">Abrir ficha</a><a href="print/Anaru_print.html" aria-label="Imprimir ficha de Anaru Waititi">Imprimir</a></div></div></article>
+<article class="ag" style="--cor:#5fae3b"><figure><img class="retrato" src="img/Kusi.png" alt="Retrato de Kusi Pachamama"><figcaption>Arte: © Celine Loretti<br>Instagram: <a href="https://www.instagram.com/ce_loretti/">@ce_loretti</a></figcaption></figure><div class="corpo"><h2>Kusi Pachamama</h2><div class="cod">“Ichuri”</div>
+<p>Especialista, Médico de Campo</p><p class="num">PV 29 · PE 24 · SAN 28 · Defesa 17</p>
+<div class="links"><a href="Kusi_op.html" aria-label="Abrir ficha de Kusi Pachamama">Abrir ficha</a><a href="print/Kusi_print.html" aria-label="Imprimir ficha de Kusi Pachamama">Imprimir</a></div></div></article>
+<article class="ag" style="--cor:#9b5de5"><figure><img class="retrato" src="img/LinQi.png" alt="Retrato de LinQì Xu"><figcaption>Arte: © Celine Loretti<br>Instagram: <a href="https://www.instagram.com/ce_loretti/">@ce_loretti</a></figcaption></figure><div class="corpo"><h2>LinQì Xu</h2><div class="cod">“Tchi”</div>
+<p>Especialista, Atirador de Elite</p><p class="num">PV 29 · PE 20 · SAN 28 · Defesa 18</p>
+<div class="links"><a href="LinQi_op.html" aria-label="Abrir ficha de LinQì Xu">Abrir ficha</a><a href="print/LinQi_print.html" aria-label="Imprimir ficha de LinQì Xu">Imprimir</a></div></div></article>
+<article class="ag" style="--cor:#3fa7ff"><figure><img class="retrato" src="img/Wellington.png" alt="Retrato de Wellington de Jesus"><figcaption>Arte: © Celine Loretti<br>Instagram: <a href="https://www.instagram.com/ce_loretti/">@ce_loretti</a></figcaption></figure><div class="corpo"><h2>Wellington de Jesus</h2><div class="cod">“PenDrive”</div>
+<p>Especialista, Técnico</p><p class="num">PV 33 · PE 20 · SAN 28 · Defesa 17</p>
+<div class="links"><a href="Wellington_op.html" aria-label="Abrir ficha de Wellington de Jesus">Abrir ficha</a><a href="print/Wellington_print.html" aria-label="Imprimir ficha de Wellington de Jesus">Imprimir</a></div></div></article>
+<article class="ag" style="--cor:#8a94a6"><div class="retrato vazio" role="img" aria-label="Sem retrato">R</div><div class="corpo"><h2>Recruta</h2>
+<p>Combatente, Operações Especiais</p><p class="num">PV 40 · PE 16 · SAN 21 · Defesa 18</p>
+<div class="links"><a href="Recruta_op.html" aria-label="Abrir ficha de Recruta">Abrir ficha</a><a href="print/Recruta_print.html" aria-label="Imprimir ficha de Recruta">Imprimir</a></div></div></article></div>
+<header><h2>Versão de 4 jogadores</h2><p>Use esta ficha do Wellington com as de Alara, Kusi e LinQi acima. Anaru não participa: ele assume a navegação e a vigia do grupo.</p></header>
+<div class="grade"><article class="ag" style="--cor:#3fa7ff"><figure><img class="retrato" src="img/Wellington.png" alt="Retrato de Wellington de Jesus"><figcaption>Arte: © Celine Loretti<br>Instagram: <a href="https://www.instagram.com/ce_loretti/">@ce_loretti</a></figcaption></figure><div class="corpo"><h2>Wellington de Jesus</h2><div class="cod">“PenDrive”</div><div class="var">Versão de 4 jogadores</div>
+<p>Especialista, Técnico</p><p class="num">PV 33 · PE 20 · SAN 28 · Defesa 17</p>
+<div class="links"><a href="Wellington_4j_op.html" aria-label="Abrir ficha de Wellington de Jesus (versão de 4 jogadores)">Abrir ficha</a><a href="print/Wellington_4j_print.html" aria-label="Imprimir ficha de Wellington de Jesus (versão de 4 jogadores)">Imprimir</a></div></div></article></div>
+<nav><a href="print/index.html">Todas as fichas para imprimir</a><a href="ordem_paranormal_template.html">Ficha em branco</a></nav>
+<p class="direitos">Arte dos retratos: © Celine Loretti, Instagram <a href="https://www.instagram.com/ce_loretti/">@ce_loretti</a>. Todos os direitos reservados. Não reproduza sem autorização da artista.</p>
+</main>
+</body>
+</html>

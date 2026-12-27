@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recruta · Ordem Paranormal</title>
+<!-- Gerado por ferramentas/fichas/gerar.js. Não edite aqui: altere o JSON em dados/personagens/. -->
+<style>
+*{box-sizing:border-box;margin:0}
+:root{--cor:#9b5de5;--fundo:#12101c;--painel:#1c1930;--linha:#393257;--texto:#ece9f6;--fraco:#aba4c4;--roxo:#c9a6ff}
+body{background:var(--fundo);color:var(--texto);font:16px/1.5 "Segoe UI",system-ui,-apple-system,sans-serif;padding:20px}
+a{color:var(--roxo)}
+.folha{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+.topo{display:grid;grid-template-columns:180px 1fr;gap:22px;background:var(--painel);border:1px solid var(--linha);border-top:4px solid var(--cor);border-radius:10px;padding:20px}
+.retrato{width:180px;height:220px;object-fit:cover;object-position:50% 15%;border-radius:8px;border:1px solid var(--linha);display:block}
+figure{margin:0}figcaption,.direitos{color:var(--fraco);font-size:.82rem;line-height:1.4}figcaption{margin-top:6px}
+.vazio{display:grid;place-items:center;font-size:4rem;font-weight:700;color:var(--fraco);background:#262140}
+h1{font-size:2.1rem;line-height:1.15}
+.cod{color:var(--roxo);font-size:1.15rem;margin-top:2px}
+.var{display:inline-block;border:1px solid var(--cor);border-radius:6px;padding:2px 10px;margin-top:8px;font-weight:600}
+.id{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px 18px;margin-top:16px}
+.id dt,.rot{color:var(--fraco);font-size:.82rem}
+.id dd{margin:0;font-weight:600}
+.vitais{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.vital{background:var(--painel);border:1px solid var(--linha);border-radius:10px;padding:12px;text-align:center}
+.vital b{font-size:2rem;line-height:1.2;font-variant-numeric:tabular-nums}
+.vital small{color:var(--fraco);font-size:1rem}
+.pv{border-top:4px solid #ff6b6b}.pe{border-top:4px solid #5cb8ff}.san{border-top:4px solid #c08bff}.def{border-top:4px solid #58d99a}
+.vital .bt{display:flex;justify-content:center;gap:8px;margin-top:6px}
+button{background:#2b2549;color:var(--texto);border:1px solid var(--linha);border-radius:6px;min-width:44px;min-height:36px;font:inherit;font-weight:600;cursor:pointer}
+button:hover{background:#3a3262}button:focus-visible,a:focus-visible{outline:2px solid var(--roxo);outline-offset:2px}
+.atr{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.atr div{background:var(--painel);border:1px solid var(--linha);border-radius:10px;text-align:center;padding:10px 4px}
+.atr b{display:block;font-size:2rem;line-height:1.15}
+section{background:var(--painel);border:1px solid var(--linha);border-radius:10px;padding:18px 20px}
+h2{font-size:1.2rem;color:var(--roxo);margin-bottom:10px}
+.rola{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;color:var(--fraco);font-weight:600;font-size:.85rem;padding:4px 10px 6px 0}
+td{padding:8px 10px 8px 0;border-top:1px solid var(--linha);vertical-align:top}
+td.n{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+td small,.nota{color:var(--fraco);font-size:.9rem;display:block}
+.per{columns:230px;column-gap:24px}
+.per div{break-inside:avoid;display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--linha);color:var(--fraco)}
+.per .t{color:var(--texto);font-weight:600}.per .t::before{content:"●";color:var(--cor);margin-right:6px}
+.per i{font-style:normal;font-size:.8rem;color:var(--fraco);font-weight:400}
+.per span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.habs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.hab{border:1px solid var(--linha);border-radius:8px;padding:12px 14px}
+.hab h3{font-size:1.02rem;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.custo{background:#25476a;color:#d9eeff;border-radius:4px;padding:0 7px;font-size:.85rem}
+.hb{background:#5a4212;color:#ffe2a3;border-radius:4px;padding:0 7px;font-size:.8rem;font-weight:600}
+.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ul{padding-left:20px}li{margin-bottom:6px}
+.hist .txt{columns:380px;column-gap:32px}.hist p{margin-bottom:10px}
+@media(max-width:720px){body{padding:12px}.topo{grid-template-columns:1fr}.vitais{grid-template-columns:1fr 1fr}.duas{grid-template-columns:minmax(0,1fr)}section{padding:14px}.per,.hist .txt{columns:1}.id{grid-template-columns:1fr 1fr}.atk,.atk tbody{display:block}.atk tr{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--linha);padding:8px 0}.atk tr:first-child{display:none}.atk td{border:0;padding:3px 0}.atk td:first-child{grid-column:1/-1}.atk td[data-r]::before{content:attr(data-r) ": ";color:var(--fraco);font-weight:400}.atr{gap:6px}.atr b{font-size:1.5rem}.atr span{font-size:.75rem}h1{font-size:1.7rem}}
+</style>
+</head>
+<body data-id="recruta" style="--cor:#8a94a6">
+<main class="folha">
+<nav><a href="index.html">← Todos os agentes</a><a href="print/Recruta_print.html">Versão para imprimir</a></nav>
+<header class="topo"><div class="retrato vazio" role="img" aria-label="Sem retrato">R</div><div><h1>Recruta</h1>
+<dl class="id"><div><dt>Classe</dt><dd>Combatente</dd></div>
+<div><dt>Trilha</dt><dd>Operações Especiais</dd></div>
+<div><dt>Origem</dt><dd>Militar</dd></div>
+<div><dt>NEX</dt><dd>20%</dd></div>
+<div><dt>Patente</dt><dd>Operador</dd></div>
+<div><dt>Especialidade</dt><dd>Militar</dd></div>
+<div><dt>Deslocamento</dt><dd>9 m (6 quadrados)</dd></div>
+<div><dt>Limite de PE por turno</dt><dd>4</dd></div></dl></div></header>
+<div class="vitais"><div class="vital pv" data-rec="pv" data-max="40"><div class="rot">Pontos de Vida</div><b>40</b><small> / 40</small>
+<div class="bt"><button type="button" data-d="-1" aria-label="Pontos de Vida: menos 1">−1</button><button type="button" data-d="1" aria-label="Pontos de Vida: mais 1">+1</button><button type="button" data-d="max" aria-label="Pontos de Vida: máximo">Máx.</button></div></div><div class="vital pe" data-rec="pe" data-max="16"><div class="rot">Pontos de Esforço</div><b>16</b><small> / 16</small>
+<div class="bt"><button type="button" data-d="-1" aria-label="Pontos de Esforço: menos 1">−1</button><button type="button" data-d="1" aria-label="Pontos de Esforço: mais 1">+1</button><button type="button" data-d="max" aria-label="Pontos de Esforço: máximo">Máx.</button></div></div><div class="vital san" data-rec="san" data-max="21"><div class="rot">Sanidade</div><b>21</b><small> / 21</small>
+<div class="bt"><button type="button" data-d="-1" aria-label="Sanidade: menos 1">−1</button><button type="button" data-d="1" aria-label="Sanidade: mais 1">+1</button><button type="button" data-d="max" aria-label="Sanidade: máximo">Máx.</button></div></div>
+<div class="vital def"><div class="rot">Defesa</div><b>18</b><div class="nota">10 + AGI + proteção</div></div></div>
+<div class="atr"><div><b>3</b><span>Agilidade</span></div>
+<div><b>2</b><span>Força</span></div>
+<div><b>1</b><span>Intelecto</span></div>
+<div><b>2</b><span>Presença</span></div>
+<div><b>2</b><span>Vigor</span></div></div>
+<section><h2>Ataques</h2><div class="rola"><table class="atk"><tr><th>Arma</th><th>Teste</th><th>Dano</th><th>Crítico</th><th>Alcance</th></tr>
+<tr><td><strong>Fuzil de assalto</strong><small>Balístico. Automática: pode atirar em rajada, com –1d20 no ataque e +1 dado de dano.</small></td><td class="n" data-r="Teste">3d20+5</td><td class="n" data-r="Dano">2d10+5</td><td class="n" data-r="Crítico">19/x3</td><td data-r="Alcance">Médio (18 m)</td></tr>
+<tr><td><strong>Pistola</strong><small>Balístico. Usa só uma mão.</small></td><td class="n" data-r="Teste">3d20+5</td><td class="n" data-r="Dano">1d12+5</td><td class="n" data-r="Crítico">18</td><td data-r="Alcance">Curto (9 m)</td></tr></table></div></section>
+<section><h2>Habilidades</h2><div class="habs"><div class="hab"><h3>Ataque Especial <span class="custo">2 PE</span></h3><p>Ao atacar, recebe +5 no teste de ataque ou +5 no dano.</p><small class="nota">Combatente (NEX 5%)</small></div>
+<div class="hab"><h3>Para Bellum</h3><p>+2 no dano com armas de fogo (já incluído nos ataques).</p><small class="nota">Origem: Militar</small></div>
+<div class="hab"><h3>Iniciativa Aprimorada</h3><p>+5 em Iniciativa (já incluído) e uma ação de movimento a mais na primeira rodada.</p><small class="nota">Trilha: Operações Especiais (NEX 10%)</small></div>
+<div class="hab"><h3>Tiro Certeiro</h3><p>Soma Agilidade (+3) no dano com armas de disparo (já incluído) e atira sem penalidade em alvos engajados corpo a corpo.</p><small class="nota">Poder geral (NEX 15%)</small></div></div></section>
+<section><h2>Perícias</h2><div class="per"><div><span>Acrobacia <i>AGI</i></span><span>3d20</span></div>
+<div><span>Adestramento <i>PRE</i></span><span>só treinada</span></div>
+<div><span>Artes <i>PRE</i></span><span>só treinada</span></div>
+<div><span>Atletismo <i>FOR</i></span><span>2d20</span></div>
+<div><span>Atualidades <i>INT</i></span><span>1d20</span></div>
+<div><span>Ciências <i>INT</i></span><span>só treinada</span></div>
+<div><span>Crime <i>AGI</i></span><span>só treinada</span></div>
+<div><span>Diplomacia <i>PRE</i></span><span>2d20</span></div>
+<div><span>Enganação <i>PRE</i></span><span>2d20</span></div>
+<div><span>Fortitude <i>VIG</i></span><span>2d20</span></div>
+<div><span>Furtividade <i>AGI</i></span><span>3d20</span></div>
+<div><span class="t">Iniciativa <i>AGI</i></span><span style="color:var(--texto);font-weight:700">3d20+10</span></div>
+<div><span>Intimidação <i>PRE</i></span><span>2d20</span></div>
+<div><span>Intuição <i>PRE</i></span><span>2d20</span></div>
+<div><span>Investigação <i>INT</i></span><span>1d20</span></div>
+<div><span class="t">Luta <i>FOR</i></span><span style="color:var(--texto);font-weight:700">2d20+5</span></div>
+<div><span>Medicina <i>INT</i></span><span>1d20</span></div>
+<div><span>Ocultismo <i>INT</i></span><span>só treinada</span></div>
+<div><span>Percepção <i>PRE</i></span><span>2d20</span></div>
+<div><span>Pilotagem <i>AGI</i></span><span>só treinada</span></div>
+<div><span class="t">Pontaria <i>AGI</i></span><span style="color:var(--texto);font-weight:700">3d20+5</span></div>
+<div><span>Profissão <i>INT</i></span><span>só treinada</span></div>
+<div><span class="t">Reflexos <i>AGI</i></span><span style="color:var(--texto);font-weight:700">3d20+5</span></div>
+<div><span>Religião <i>PRE</i></span><span>só treinada</span></div>
+<div><span class="t">Sobrevivência <i>INT</i></span><span style="color:var(--texto);font-weight:700">1d20+5</span></div>
+<div><span class="t">Tática <i>INT</i></span><span style="color:var(--texto);font-weight:700">1d20+5</span></div>
+<div><span>Tecnologia <i>INT</i></span><span>só treinada</span></div>
+<div><span>Vontade <i>PRE</i></span><span>2d20</span></div></div>
+<p class="nota" style="margin-top:10px">● treinada (+5). Role a quantidade de d20 indicada, fique com o maior e some o bônus.</p></section>
+<div class="duas"><section><h2>Equipamento (7 de 10 espaços)</h2><table><tr><th>Item</th><th>Cat.</th><th>Esp.</th></tr>
+<tr><td>Fuzil de assalto<small>Balas longas</small></td><td>II</td><td>2</td></tr>
+<tr><td>Pistola<small>Balas curtas</small></td><td>I</td><td>1</td></tr>
+<tr><td>Proteção leve<small>Defesa +5</small></td><td>I</td><td>2</td></tr>
+<tr><td>Balas longas<small>Dura uma cena</small></td><td>I</td><td>1</td></tr>
+<tr><td>Balas curtas<small>Dura duas cenas</small></td><td>0</td><td>1</td></tr></table></section>
+<section><h2>Dotação da Fundação <span class="hb" title="Habilidade da campanha: não existe no livro">campanha</span></h2><p class="nota" style="margin-bottom:8px">Entregue a cada missão. Não conta no limite de itens nem na carga.</p><ul><li><strong>2× Balas longas (reserva)</strong><small class="nota">Cada pacote dura uma cena.</small></li>
+<li><strong>Lanterna comum</strong><small class="nota">Só iluminação; não ofusca como a lanterna tática.</small></li></ul></section></div>
+<div class="duas"><section><h2>Forças</h2><ul><li>Preparo militar completo</li>
+<li>Rápido para agir</li></ul></section>
+<section><h2>Fraquezas</h2><p>A definir com o mestre.</p></section></div>
+<section class="hist"><h2>Histórico</h2><div class="txt"><p>Ficha genérica de agente militar da Fundação, para jogador novo, substituto ou aliado controlado pelo mestre. Escolha nome, codinome e história.</p></div></section>
+</main><script>
+document.querySelectorAll('[data-rec]').forEach(function (c) {
+  var chave = 'ficha:' + document.body.dataset.id + ':' + c.dataset.rec, max = +c.dataset.max, alvo = c.querySelector('b'), v = max;
+  try { var g = localStorage.getItem(chave); if (g !== null) v = Math.min(max, Math.max(0, +g || 0)); } catch (x) {}
+  function mostra() { alvo.textContent = v; }
+  c.addEventListener('click', function (ev) {
+    var d = ev.target.dataset.d; if (!d) return;
+    v = d === 'max' ? max : Math.min(max, Math.max(0, v + +d)); mostra();
+    try { localStorage.setItem(chave, v); } catch (x) {}
+  });
+  mostra();
+});
+</script>
+</body>
+</html>
