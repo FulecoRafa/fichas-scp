@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" role="img"><title>SCP-049, desenho original</title><defs><clipPath id="c"><circle cx="128" cy="128" r="118"/></clipPath></defs><circle cx="128" cy="128" r="122" fill="#14211f" stroke="#3f9c93" stroke-width="10"/><g clip-path="url(#c)">
+<path d="M36 256q8-92 60-108h64q52 16 60 108z" fill="#0b1110"/>
+<path d="M70 118Q66 34 128 34t58 84q2 40-28 48H98q-30-8-28-48z" fill="#0b1110"/>
+<path d="M88 104q0-46 40-46t40 46q0 34-20 46l-20 66-20-66q-20-12-20-46z" fill="#d9d2c0"/>
+<path d="M112 136h32l-16 80z" fill="#b8ae97"/><path d="M128 140v70" stroke="#8d846f" stroke-width="3"/>
+<circle cx="110" cy="106" r="13" fill="#14211f" stroke="#8d846f" stroke-width="4"/><circle cx="146" cy="106" r="13" fill="#14211f" stroke="#8d846f" stroke-width="4"/>
+<circle cx="113" cy="103" r="3" fill="#7fe0d5"/><circle cx="149" cy="103" r="3" fill="#7fe0d5"/>
+</g><circle cx="128" cy="128" r="122" fill="none" stroke="#3f9c93" stroke-width="10"/></svg>

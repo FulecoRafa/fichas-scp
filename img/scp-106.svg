@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" role="img"><title>SCP-106, desenho original</title><defs><clipPath id="c"><circle cx="128" cy="128" r="118"/></clipPath></defs><circle cx="128" cy="128" r="122" fill="#171310" stroke="#7a5c38" stroke-width="10"/><g clip-path="url(#c)">
+<path d="M20 60q40-30 60 0t70-20 86 40v176H20z" fill="#080605"/>
+<path d="M58 256q6-76 46-92h48q40 16 46 92z" fill="#3a2c1f"/>
+<path d="M84 98q0-52 44-52t44 52q0 34-16 50-12 20-28 20t-28-20q-16-16-16-50z" fill="#6b5238"/>
+<path d="M98 94q12-10 24 0-2 14-12 14t-12-14zM158 94q-12-10-24 0 2 14 12 14t12-14z" fill="#080605"/>
+<circle cx="111" cy="99" r="3.5" fill="#efe6cf"/><circle cx="145" cy="99" r="3.5" fill="#efe6cf"/>
+<path d="M98 128q30 22 60 0-6 26-30 26t-30-26z" fill="#080605"/>
+<path d="M106 134v8M116 138v8M128 139v8M140 138v8M150 134v8" stroke="#d8c9a3" stroke-width="5"/>
+<path d="M94 78q12-8 26-2M162 78q-12-8-26-2M104 66q24-8 48 0" stroke="#3f2f1e" stroke-width="4" fill="none"/>
+</g><circle cx="128" cy="128" r="122" fill="none" stroke="#7a5c38" stroke-width="10"/></svg>

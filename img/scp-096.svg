@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" role="img"><title>SCP-096, desenho original sem o rosto</title><defs><clipPath id="c"><circle cx="128" cy="128" r="118"/></clipPath></defs><circle cx="128" cy="128" r="122" fill="#1e2930" stroke="#9fb6c6" stroke-width="10"/><g clip-path="url(#c)">
+<path d="M74 256q0-74 30-92h48q30 18 30 92z" fill="#cfd9de"/>
+<ellipse cx="128" cy="96" rx="40" ry="52" fill="#dfe7ea"/>
+<path d="M56 256l12-96q4-20 20-34l14 10q-12 18-14 34l-8 86zM200 256l-12-96q-4-20-20-34l-14 10q12 18 14 34l8 86z" fill="#e9eff1"/>
+<g stroke="#eef3f5" stroke-width="12" stroke-linecap="round" fill="none"><path d="M94 138L98 74M106 138L112 66M118 138L124 64M162 138L158 74M150 138L144 66M138 138L132 64"/></g>
+<g stroke="#8ea3ad" stroke-width="2" fill="none"><path d="M100 130l5-56M112 130l6-60M156 130l-5-56M144 130l-6-60M128 130V66"/></g>
+<path d="M104 180q24 12 48 0M100 200q28 12 56 0" stroke="#a9b9c1" stroke-width="4" fill="none"/>
+</g><circle cx="128" cy="128" r="122" fill="none" stroke="#9fb6c6" stroke-width="10"/></svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" role="img"><title>SCP-082, desenho original</title><defs><clipPath id="c"><circle cx="128" cy="128" r="118"/></clipPath></defs><circle cx="128" cy="128" r="122" fill="#2a1714" stroke="#d4694f" stroke-width="10"/><g clip-path="url(#c)">
+<path d="M10 256q6-66 62-78h112q56 12 62 78z" fill="#7a1f2b"/>
+<path d="M104 178h48l-24 40z" fill="#efe6d6"/>
+<path d="M128 34q26 6 36 44 26 22 26 64 0 54-62 54t-62-54q0-42 26-64 10-38 36-44z" fill="#b9815a"/>
+<path d="M66 118q-16 4-14 26t16 22zM190 118q16 4 14 26t-16 22z" fill="#3a2a22"/>
+<path d="M96 62l-6-34 20 14 18-22 18 22 20-14-6 34q-32-10-64 0z" fill="#e3b341"/>
+<path d="M84 104q18-10 36 2M172 104q-18-10-36 2" stroke="#5a3826" stroke-width="7" fill="none" stroke-linecap="round"/>
+<ellipse cx="104" cy="118" rx="11" ry="8" fill="#1a0f0c"/><ellipse cx="152" cy="118" rx="11" ry="8" fill="#1a0f0c"/>
+<circle cx="106" cy="117" r="3" fill="#f3e2b8"/><circle cx="154" cy="117" r="3" fill="#f3e2b8"/>
+<ellipse cx="128" cy="134" rx="16" ry="14" fill="#a56c49"/>
+<rect x="82" y="154" width="92" height="28" rx="8" fill="#8a2a24"/>
+<g fill="#f2ead6"><rect x="86" y="157" width="12" height="22"/><rect x="100" y="157" width="12" height="22"/><rect x="114" y="157" width="13" height="22"/><rect x="129" y="157" width="13" height="22"/><rect x="144" y="157" width="12" height="22"/><rect x="158" y="157" width="12" height="22"/></g>
+<path d="M84 168h88" stroke="#8a2a24" stroke-width="2"/><path d="M150 72l18 26M74 146l10-16" stroke="#7d4f36" stroke-width="3"/>
+</g><circle cx="128" cy="128" r="122" fill="none" stroke="#d4694f" stroke-width="10"/></svg>

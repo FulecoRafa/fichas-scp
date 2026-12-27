@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" role="img"><title>SCP-2273, desenho original</title><defs><clipPath id="c"><circle cx="128" cy="128" r="118"/></clipPath></defs><circle cx="128" cy="128" r="122" fill="#1a2214" stroke="#6f9a4a" stroke-width="10"/><g clip-path="url(#c)">
+<path d="M22 256q2-84 60-100h92q58 16 60 100z" fill="#4e5b34"/>
+<path d="M22 196q14-44 58-44l10 50-50 30zM234 196q-14-44-58-44l-10 50 50 30z" fill="#6c7a45"/>
+<path d="M78 112q0-66 50-66t50 66q0 40-24 56l-10 22h-32l-10-22q-24-16-24-56z" fill="#5d6b3b"/>
+<path d="M128 46v52M92 66l22 30M164 66l-22 30" stroke="#333c20" stroke-width="5"/>
+<ellipse cx="100" cy="114" rx="17" ry="22" fill="#9b2f22" transform="rotate(14 100 114)"/><ellipse cx="156" cy="114" rx="17" ry="22" fill="#9b2f22" transform="rotate(-14 156 114)"/>
+<path d="M94 106l12 16M106 104l-10 20M150 104l12 18M160 106l-10 16" stroke="#e0866f" stroke-width="2"/>
+<path d="M116 150h24l-6 40h-12z" fill="#2c341c"/>
+<path d="M58 214l8 7 11-3-4 10 6 9-11-1-7 9-3-11-11-4 10-5z" fill="#c9b04a"/>
+<path d="M190 60V22M198 66l12-32" stroke="#6c7a45" stroke-width="5" stroke-linecap="round"/>
+</g><circle cx="128" cy="128" r="122" fill="none" stroke="#6f9a4a" stroke-width="10"/></svg>

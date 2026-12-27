@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" role="img"><title>SCP-173, desenho original</title><defs><clipPath id="c"><circle cx="128" cy="128" r="118"/></clipPath></defs><circle cx="128" cy="128" r="122" fill="#2b241d" stroke="#c98a4b" stroke-width="10"/><g clip-path="url(#c)">
+<path d="M72 256V170q0-24 24-30l8-6q-24-14-24-52 0-46 48-46t48 46q0 38-24 52l8 6q24 6 24 30v86z" fill="#c9b38f"/>
+<path d="M80 176l-26 80h26zM176 176l26 80h-26z" fill="#a8916d"/>
+<path d="M104 70q10-10 20 2v20q-10 10-20-2zM132 72q10-12 20-2v20q-10 12-20 2z" fill="#4a7a4a"/>
+<circle cx="114" cy="82" r="5" fill="#111"/><circle cx="142" cy="82" r="5" fill="#111"/>
+<path d="M112 104q16-10 32 0l-6 16h-20z" fill="#a83226"/>
+<path d="M96 160l22 26-10 24 16 30M160 158l-14 30 12 26" fill="none" stroke="#6d5a3f" stroke-width="4"/>
+</g><circle cx="128" cy="128" r="122" fill="none" stroke="#c98a4b" stroke-width="10"/></svg>
